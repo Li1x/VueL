@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- 
+        v-show底层原理：切换css的 display: none 来控制显示隐藏
+        v-if底层原理: 切换元素的存在与否，v-if会在DOM中添加或删除元素
+    -->
+
+    <div id="app">
+        <div v-show="flag" class="box">我是v-show控制的盒子</div>
+        <div v-if="flag" class="box">我是v-if控制的盒子</div>
+    </div>
+
+    <!-- 引入的是开发版本包 - 包含完整的注释和警告 -->
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.7.16/dist/vue.js"></script>
+
+    <script>
+        const app = new Vue({
+            el: '#app',
+            data: {
+                flag: true,
+            }
+        })
+    </script>
+
+</body>
+</html>

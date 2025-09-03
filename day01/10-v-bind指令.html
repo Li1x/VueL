@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="app">
+        <!-- v-bind:src === :src -->
+        <img :src="imgUrl" :title="msg" alt="图片">
+        <img :src="imgUrl" :title="msg" alt="图片">
+    </div>
+    <!-- 引入的是开发版本包 - 包含完整的注释和警告 -->
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.7.16/dist/vue.js"></script>
+
+    <script>
+        const app = new Vue({
+            el: '#app',
+            data: {
+                imgUrl: './imgs/8.png',
+                msg: 'hello yf',
+            },
+        })
+    </script>
+
+</body>
+</html>

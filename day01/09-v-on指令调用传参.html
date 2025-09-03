@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="app">
+        <div class="box">
+            <h1> 小黑自动售货机 </h1>
+            <button @click="buy(5)"> 可乐5元 </button>
+            <button @click="buy(10)"> 咖啡10元 </button>
+            <button @click="buy(8)"> 牛奶8元 </button>
+        </div>
+        <p> 银行卡余额: {{money}} </p>
+    </div>
+
+    <!-- 引入的是开发版本包 - 包含完整的注释和警告 -->
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.7.16/dist/vue.js"></script>
+
+    <script>
+        const app = new Vue({
+            el: '#app',
+            data: {
+                money: 999,
+            },
+            methods: {
+                buy(price){
+                    console.log('购买饮料')
+                    // 购买可乐，扣除5元
+                    this.money -= price
+                },
+            }
+        })
+    </script>
+
+</body>
+</html>

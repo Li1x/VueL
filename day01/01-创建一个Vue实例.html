@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 
+        创建Vue实例, 初始化渲染
+        1. 准备容器
+        2. 引包 ( 开发版本 / 生产版本 )
+        3. 创建Vue实例
+        4. 配置项
+    -->
+
+    <div class="box">
+        box --- {{ count }}
+    </div>
+    <div class="box2">
+        box2 --- {{ msg }}
+    </div>
+
+    <!-- 水平线 -->
+    <hr>
+
+    <div id="app">
+        <!-- 这里将来会编写一些用于渲染的代码逻辑 -->
+        {{ msg }}
+        <br>
+        <a href="aaa">{{ count }}</a>
+    </div>
+
+    <!-- 引入的是开发版本包 - 包含完整的注释和警告 -->
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.7.16/dist/vue.js"></script>
+
+    <script>
+        // 一旦引入 VueJS 核心包, 在全局环境, 就有了 Vue 构造函数
+        const app = new Vue({
+            // 1. el: 指定容器
+            el : '#app',
+            // 2. data: 用于提供要渲染的数据
+            data : {
+                msg : 'Hello sdsdsdsd!',
+                count : 666
+            }
+        })
+    </script>
+
+</body>
+</html>

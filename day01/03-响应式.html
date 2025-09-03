@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="app">
+        <p> {{ msg }} </p>
+        <p> 数量: {{ count }} </p>
+    </div>
+
+    <!-- 引入的是开发版本包 - 包含完整的注释和警告 -->
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.7.16/dist/vue.js"></script>
+
+    <script>
+        const app = new Vue({
+            el: '#app',
+            data: {
+                // 响应式数据
+                msg: '你好 黑马',
+                count: 100,
+            }
+        })
+
+        // 响应式数据: Vue实例中 data 中定义的属性
+        // 1. 访问数据 实例.属性名
+        // 2. 修改数据 实例.属性名 = 新值
+
+    </script>
+
+</body>
+</html>
